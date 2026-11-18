@@ -6,7 +6,7 @@ EAPI=7
 inherit git-r3
 
 EGIT_REPO_URI="https://github.com/LibreELEC/brcmfmac_sdio-firmware.git"
-EGIT_COMMIT="033a1d96765752aa8c1ea63b65656afb16bedd2c"
+EGIT_COMMIT="cd0502653db3739843b0a41a560b66dcf245567b"
 
 DESCRIPTION="Broadcom SDIO firmware"
 HOMEPAGE="https://github.com/LibreELEC/brcmfmac_sdio-firmware"
@@ -26,7 +26,12 @@ src_prepare() {
 		brcmfmac4339-sdio.bin \
 		brcmfmac43430-sdio.bin \
 		brcmfmac43455-sdio.bin \
-		brcmfmac4356-sdio.bin || die
+		brcmfmac4356-sdio.bin \
+		brcmfmac43430a0-sdio.bin \
+		brcmfmac4335-sdio.bin \
+		brcmfmac4334-sdio.bin \
+		brcmfmac4330-sdio.bin \
+		brcmfmac4329-sdio.bin || die
 }
 
 src_install() {
