@@ -7,7 +7,7 @@ DESCRIPTION="Meta package for packages required to support the PinePhone Pro"
 HOMEPAGE="https://pine64.org/devices/pinephone_pro/"
 
 LICENSE="metapackage"
-SLOT="5"
+SLOT="0"
 KEYWORDS="~arm64"
 IUSE="geolocation kde"
 
@@ -26,7 +26,7 @@ RDEPEND="
 	geolocation? ( sci-geosciences/gpsd )
 	kde? (
 		|| (
-			>=kde-plasma/kwin-${PV}:${SLOT}[gles2-only]
+			kde-plasma/kwin[gles2-only]
 			>=media-libs/mesa-26.2.0
 		)
 	)
