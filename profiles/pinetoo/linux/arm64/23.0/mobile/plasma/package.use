@@ -3,3 +3,6 @@ kde-plasma/plasma-mobile-meta gtk
 
 # Required for kde-plasma/plasma-dialer
 dev-qt/qtdeclarative localstorage
+
+# Use KWin Wayland DisplayServer, not X11
+gui-apps/sddm-gentoo-config kwin
